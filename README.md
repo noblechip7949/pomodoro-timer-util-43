@@ -1,2 +1,9 @@
-# pomodoro-timer-util-43
-A simple pomodoro timer project
+# Pomodoro Timer
+
+A simple pomodoro timer project.
+\n
+## Getting Started
+
+```bash
+python main.py
+```
